@@ -45,6 +45,7 @@ To get started, follow these steps:
 
    Make sure you have [Node.js](https://nodejs.org/) installed. Then, run:
    `npm install`
+   `npm install -g concurrently`
 
 ## Usage
 
@@ -80,7 +81,7 @@ To choose a different algorithm, modify the first argument in `npm start` or dir
 
 ### Telegram Notifications
 
-If configured, the script will send notifications to a Telegram bot when it finds a matching Bitcoin address. To enable notifications, set the **Chat ID** and **Secret Token** for your Telegram bot in the code (`telegramChatId` and `telegramSecret`).
+If configured, the script will send notifications to a Telegram bot when it finds a matching Bitcoin address. To enable notifications, set the **Chat ID** and **Secret Token** for your Telegram bot in the .env (`telegramChatId` and `telegramSecret`).
 
 ---
 
